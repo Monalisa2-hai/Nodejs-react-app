@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER*/
+.header {
+  display: flex;
+  background-color: #003399;
+  color: white;
+  padding: 15px 40px;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-item {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+}
+
+/* Smooth floating navbar hover */
+.nav-item:hover {
+  background-color: #005fa3;
+  transform: translateY(-3px);
+  color: white;
+}
+
+
+  /* BANNER*/
+.banner {
+  width: 100%;
+  height: 600px; 
+  position: relative;
+  background-color: aqua; 
+  margin-bottom: 100px;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+  object-fit: cover;
+}
+
+.bannerText {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  color: white;
+  font-size: 36px;
+  text-align: center;
+  font-weight: bold;
+  transform: translate(-50%, -50%);
+}
+.bannerText {
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  color: white;
+  font-size: 36px;
+  text-align: center;
+  font-weight: bold;
+  transform: translate(-50%, -50%);
+  transition: text-shadow 0.3s ease;
+}
+
+.bannerText:hover {
+  text-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
+
+
+
+ /*SERVICE CARD*/
+.servicescard {
+  background-color: antiquewhite;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px black;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.servicescard:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.servicesicon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.servicescard h3 {
+  font-size: 20px;
+  color: red;
+  margin-bottom: 10px;
+}
+
+.servicescard p {
+  font-size: 14px;
+  color: blueviolet;
+}
+
+/*SERVICES SECTION*/
+.services {
+  margin-top: 20px;
+}
+
+.serviceslist {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.services h2 {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* SIGNUP FORM*/
+.signup-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 5px 10px deepskyblue;
+
+}
+
+.signup-title {
+  text-align: center;
+  color: #0077cc;
+  margin-bottom: 25px;
+}
+
+/* Form input fields */
+.signup-form .form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-field {
+  padding: 12px 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Focus effect */
+.input-field:focus {
+  border-color: #0077cc;
+  box-shadow: 0 0 5px rgba(0, 119, 204, 0.5);
+  outline: none;
+}
+
+/* Error state */
+.error {
+  color: #d93025;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+/* Submit button */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0077cc;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.signup-btn:hover {
+  background-color: #005fa3;
+
+}
+
+/* Success message or general message */
+.signup-message {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.logo-img {
+  width: 32px;
+  height: auto;
+  
+  
+}
+
+.logo-text {
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+
+}
+
+
+
+/*Footer*/
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+}
+
+.app-content {
+  flex: 1; 
+}
+
+.footer {
+  background-color: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
